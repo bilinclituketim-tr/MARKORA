@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARKORA | Marka Kimliği Oluşturucu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MARKORA<span>.</span></div>
+
+    <nav>
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#olustur">Marka Oluştur</a>
+        <a href="#kampanya">Reklam Oluştur</a>
+    </nav>
+
+    <a href="#olustur" class="nav-button">Hemen Başla ✨</a>
+</header>
+
+<main>
+
+    <section class="hero" id="anasayfa">
+        <div class="hero-content">
+            <div class="tag">✦ YARATICILIĞIN MARKAYLA BULUŞSUN</div>
+
+            <h1>Sıradan olma,<br><span>markanı yarat!</span></h1>
+
+            <p>
+                Hayalindeki markayı birlikte tasarlayalım.
+                Sloganını bul, renklerini seç ve markanın
+                benzersiz kimliğini oluştur.
+            </p>
+
+            <a href="#olustur" class="main-button">Markamı Oluştur →</a>
+
+            <div class="hero-note">
+                ✨ Yaratıcılığını keşfetmenin tam zamanı!
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-card">
+                <div class="visual-icon">🎨</div>
+                <h2>Senin Fikrin.</h2>
+                <h2 class="gradient-text">Senin Markan.</h2>
+
+                <div class="color-circles">
+                    <span></span><span></span>
+                    <span></span><span></span>
+                </div>
+
+                <p>CREATE YOUR IDENTITY</p>
+            </div>
+
+            <div class="floating-star">✦</div>
+            <div class="floating-heart">♥</div>
+        </div>
+    </section>
+
+    <section class="about" id="hakkimizda">
+        <div class="section-tag">MARKORA HAKKINDA</div>
+        <h2>Bir marka, bir hikâyeyle başlar.</h2>
+        <p>
+            MARKORA ile markanın hikâyesini keşfet
+            ve kendi kimliğini oluşturmaya başla.
+        </p>
+    </section>
+
+    <section class="create-section" id="olustur">
+        <div class="section-tag">✦ MARKA ATÖLYESİ</div>
+        <h2>Markanın hikâyesini başlatalım!</h2>
+        <p>Bize markanı anlat, senin için özgün bir kimlik oluşturalım.</p>
+
+        <form id="brandForm" class="brand-form">
+
+            <div class="form-group">
+                <label for="brandName">Marka Adı</label>
+                <input type="text" id="brandName" placeholder="Örn: Luna Coffee" required>
+            </div>
+
+            <div class="form-group">
+                <label for="sector">Markanın Sektörü</label>
+                <select id="sector" required>
+                    <option value="">Bir sektör seç</option>
+                    <option value="gida">Yiyecek & İçecek</option>
+                    <option value="moda">Moda & Giyim</option>
+                    <option value="guzellik">Güzellik & Kozmetik</option>
+                    <option value="teknoloji">Teknoloji</option>
+                    <option value="egitim">Eğitim</option>
+                    <option value="spor">Spor & Sağlık</option>
+                    <option value="diger">Diğer</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="audience">Hedef Kitlen</label>
+                <select id="audience" required>
+                    <option value="">Hedef kitleni seç</option>
+                    <option value="gencler">Gençler</option>
+                    <option value="yetiskinler">Yetişkinler</option>
+                    <option value="cocuklar">Çocuklar ve Aileler</option>
+                    <option value="profesyoneller">Profesyoneller</option>
+                    <option value="herkes">Her yaş grubu</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="personality">Markanın Tarzı</label>
+                <select id="personality" required>
+                    <option value="">Bir marka tarzı seç</option>
+                    <option value="modern">Modern ve Yenilikçi</option>
+                    <option value="luxury">Lüks ve Zarif</option>
+                    <option value="enerjik">Enerjik ve Eğlenceli</option>
+                    <option value="dogal">Doğal ve Samimi</option>
+                    <option value="kurumsal">Güvenilir ve Profesyonel</option>
+                </select>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="description">Markanı Kısaca Tanıt</label>
+                <textarea id="description" rows="4"
+                    placeholder="Markan ne sunuyor?" required></textarea>
+            </div>
+
+            <button type="submit" class="generate-button full-width">
+                ✨ Marka Kimliğimi Oluştur
+            </button>
+        </form>
+
+        <div id="result" class="result-section" hidden>
+            <h2>İşte Markanın Kimliği! 🎉</h2>
+            <div id="resultContent"></div>
+
+            <div class="logo-studio">
+                <div class="section-tag">✦ LOGO TASARIM ATÖLYESİ</div>
+                <h2>Markanın logosunu tasarla!</h2>
+                <p>Farklı tasarımları dene, sana en uygun logoyu oluştur.</p>
+
+                <div class="logo-controls">
+                    <div>
+                        <label for="logoStyle">Logo Tarzı</label>
+                        <select id="logoStyle">
+                            <option value="modern">Modern ve Minimalist</option>
+                            <option value="colorful">Renkli ve Eğlenceli</option>
+                            <option value="luxury">Profesyonel ve Lüks</option>
+                            <option value="natural">Doğal ve Organik</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="logoSymbol">Logo Sembolü</label>
+                        <select id="logoSymbol">
+                            <option value="✦">Yıldız ✦</option>
+                            <option value="♡">Kalp ♡</option>
+                            <option value="❀">Çiçek ❀</option>
+                            <option value="◈">Geometrik ◈</option>
+                            <option value="☀">Güneş ☀</option>
+                            <option value="✿">Papatya ✿</option>
+                            <option value="◇">Elmas ◇</option>
+                            <option value="∞">Sonsuzluk ∞</option>
+                            <option value="☕">Kahve ☕</option>
+                            <option value="⚡">Enerji ⚡</option>
+                            <option value="●">Daire ●</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="logoColor">Logo Rengi</label>
+                        <input type="color" id="logoColor" value="#7545E8">
+                    </div>
+
+                    <div>
+                        <label for="logoSubtitle">Alt Yazı</label>
+                        <input type="text" id="logoSubtitle"
+                            placeholder="Örn: CREATE YOUR STYLE">
+                    </div>
+                </div>
+
+                <div class="logo-preview" id="logoPreview">
+                    <div class="logo-art">
+                        <div class="logo-symbol">✦</div>
+                        <div class="logo-word">MARKORA</div>
+                        <div class="logo-subtitle">CREATE YOUR IDENTITY</div>
+                    </div>
+                </div>
+
+                <div class="logo-actions">
+                    <button type="button" id="updateLogo" class="generate-button">
+                        ✨ Logoyu Güncelle
+                    </button>
+                    <button type="button" id="downloadLogo" class="generate-button">
+                        🖼️ Logoyu PNG İndir
+                    </button>
+                </div>
+            </div>
+
+            <button type="button" id="downloadPDF" class="generate-button">
+                📄 Marka Raporumu PDF İndir
+            </button>
+
+            <button type="button" id="newBrand" class="generate-button">
+                Yeni Marka Oluştur ↻
+            </button>
+        </div>
+    </section>
+
+    <section class="campaign-section" id="kampanya">
+        <div class="section-tag">✦ MARKORA REKLAM ATÖLYESİ</div>
+
+        <h2>Markanın reklamını oluşturalım!</h2>
+        <p>Markana özel reklam fikirleri ve sosyal medya içerikleri hazırla.</p>
+
+        <form id="campaignForm" class="campaign-form">
+
+            <div class="form-group">
+                <label for="campaignName">Marka Adı</label>
+                <input type="text" id="campaignName"
+                    placeholder="Marka adını gir" required>
+            </div>
+
+            <div class="form-group">
+                <label for="campaignPlatform">Reklam Platformu</label>
+                <select id="campaignPlatform" required>
+                    <option value="">Platform seç</option>
+                    <option value="Instagram">Instagram</option>
+                    <option value="TikTok">TikTok</option>
+                    <option value="Facebook">Facebook</option>
+                    <option value="YouTube">YouTube</option>
+                    <option value="Google">Google</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="campaignGoal">Kampanya Amacı</label>
+                <select id="campaignGoal" required>
+                    <option value="">Kampanya amacı seç</option>
+                    <option value="bilinirlik">Marka bilinirliği</option>
+                    <option value="satis">Satışları artırmak</option>
+                    <option value="takipci">Takipçi kazanmak</option>
+                    <option value="urun">Yeni ürün tanıtmak</option>
+                    <option value="etkilesim">Etkileşim kazanmak</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="campaignAudience">Hedef Kitle</label>
+                <input type="text" id="campaignAudience"
+                    placeholder="Örn: 18-25 yaş arası gençler" required>
+            </div>
+
+            <div class="form-group">
+                <label for="campaignTone">Reklamın Tarzı</label>
+                <select id="campaignTone" required>
+                    <option value="">Reklam tarzı seç</option>
+                    <option value="samimi">Samimi ve sıcak</option>
+                    <option value="profesyonel">Profesyonel</option>
+                    <option value="eglenceli">Eğlenceli ve enerjik</option>
+                    <option value="luxury">Lüks ve prestijli</option>
+                </select>
+            </div>
+
+            <button type="submit" class="generate-button">
+                ✨ Reklam Kampanyamı Oluştur
+            </button>
+        </form>
+
+        <div id="campaignResult" class="campaign-result" hidden></div>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 MARKORA. Tüm hakları saklıdır.
+</footer>
+
+<script src="script.js"></script>
+<script src="extras.js"></script>
+
+</body>
+</html>
